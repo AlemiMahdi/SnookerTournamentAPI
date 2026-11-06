@@ -81,12 +81,10 @@ namespace SnookerTournamentAPI.Services
         private List<Match> CreateDraw(int tournamentId, List<Player> players)
         {
             // TODO KRAV-07:
-            // Lottning får genomföras när:
-            // - Minst 8 spelare är anmälda.
-            // - Antalet deltagare är jämnt.
-            //
-            // Spelarna ska slumpas och paras ihop två och två.
-            // Varje spelare får bara förekomma en gång.
+            // Kontrollera minst 8 deltagare och jämnt antal.
+            // Slumpa och para ihop spelarna.
+            // Varje spelare får förekomma en gång.
+            // Hantera även försök till otillåten lottning.
 
             throw new NotImplementedException();
         }
