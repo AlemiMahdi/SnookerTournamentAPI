@@ -75,7 +75,7 @@ Startprojektet innehåller medvetet ofärdiga funktioner:
 - **KRAV-05:** Begränsa antalet deltagare till 16 per turnering.
 - **KRAV-07:** Implementera lottning och hantering av otillåtna lottningar.
 
-Eleverna ska även verifiera befintlig funktionalitet, skriva enhetstester och integrationstester samt dokumentera testresultat enligt inlämningsuppgiften.
+Studenterna ska även verifiera befintlig funktionalitet, skriva enhetstester och integrationstester samt dokumentera testresultat enligt inlämningsuppgiften.
 
 ## Testning
 
