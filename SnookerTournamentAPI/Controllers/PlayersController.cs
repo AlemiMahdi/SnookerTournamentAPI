@@ -40,6 +40,9 @@ namespace SnookerTournamentAPI.Controllers
         public async Task<IActionResult> Create(Player player)
         {
             var createdPlayer = await _playerService.CreateAsync(player);
+
+            if (createdPlayer is null)
+                return Conflict("En spelare med denna e-postadress finns redan.");
                         
             return CreatedAtAction(nameof(GetById), new { id = createdPlayer.Id }, createdPlayer);
         }
